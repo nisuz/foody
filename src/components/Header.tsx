@@ -5,7 +5,7 @@ export default function Header() {
   return (
     <header style={{ padding: '1rem', borderBottom: '1px solid #eee' }}>
       <nav>
-        <Link href="/">Foody</Link>
+        <Link href="/"><img src="/logo.png" alt="Foody Logo" /></Link>
       </nav>
     </header>
   )

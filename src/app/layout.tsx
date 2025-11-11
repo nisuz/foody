@@ -1,7 +1,5 @@
 import '../styles/globals.css'
-import React from 'react'
-import Header from '../components/Header'
-import LoadingBar from '../components/LoadingBar'
+
 
 // NOTE: update `metadataBase` to your production site URL (used for canonical & open graph)
 export const metadata = {

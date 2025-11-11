@@ -1,4 +1,4 @@
-import React from 'react';
+import Header from "../components/Header";
 
 // Custom component for the pulsing dots animation
 const PulsingDotsLoader = () => (
@@ -34,13 +34,15 @@ const GlobalStyles = () => (
 
 const App = () => {
   return (
-    <>
-      <GlobalStyles />
-      {/* Container to center content vertically and horizontally */}
+    // <>
+    //   <GlobalStyles />
+    //   {/* Container to center content vertically and horizontally */}
       <div className="flex items-center justify-center min-h-screen">
-        <PulsingDotsLoader />
-      </div>
-    </>
+    {/* //     <PulsingDotsLoader /> */}
+    <Header />
+     </div>
+    // </>
+    
   );
 };
 
